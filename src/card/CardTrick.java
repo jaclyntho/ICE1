@@ -33,6 +33,10 @@ public class CardTrick {
             c.setSuit(Card.SUITS[random.nextInt(4)]);
             magicHand[i] = c;
         }
+
+        Card luckyCard = new Card();
+        luckyCard.setValue(4);
+        luckCard.setSuit("Hearts");
         
         Scanner input = new Scanner(System.in);
         System.out.println("Pick a card! Any card! (Must be a value between 1-13.): ");
@@ -76,7 +80,7 @@ public class CardTrick {
         if (userCard.getValue() == luckyCard.getValue() && 
             userCard.getSuit().equalsIgnoreCase(luckyCard.getSuit()))
         {
-            System.out.println("You found the lucky card 2 of Clubs!");
+            System.out.println("You found the lucky card " + luckyCard.getValue() + "of " + luckyCard.getSuit() + ".");
         }
     }  
 }
